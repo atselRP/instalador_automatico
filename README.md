@@ -1,0 +1,2 @@
+# instalador_automatico
+instalador_automatico FC27
